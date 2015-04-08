@@ -2,6 +2,9 @@
 
 ## Guides
 
+- [[Usage examples|Usage-examples]]
+- [[Building with code coverage|Building-with-code-coverage]]
+
 ## Documentation
 
 - [OpenSSL](https://www.openssl.org/)
