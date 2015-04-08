@@ -3,6 +3,7 @@
 ## Guides
 
 - [[Usage examples|Usage-examples]]
+- [[Usage library|Library-examples]]
 - [[Building with code coverage|Building-with-code-coverage]]
 
 ## Documentation
