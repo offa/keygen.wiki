@@ -1,0 +1,67 @@
+The project can build with code coverage using *gcov*. This feature is optional and off as default.
+
+Code coverage is only supported in *Debug*-mode.
+
+# 1. Requirements
+
+For code coverage **gcov** is required.
+
+
+# 2. General
+
+In general generating coverage files requires following steps:
+
+1. **Building with coverage enabled**
+1. **Running tests**
+1. **Generate gcov files**
+
+In a nutshell:
+
+```
+mkdir build
+cmake -DCOVERAGE=ON ..
+make
+ctest
+make coverage
+```
+
+
+## 2.1 Enabling code coverage
+
+The code coverage is enabled through the **`COVERAGE`** option.
+
+| `COVERAGE` |                  |
+|------------|------------------|
+| **ON**     | Enable coverage  |
+| **OFF**    | Disable coverage *(Default*) |
+
+This is usualy enabled using the `-D<OPTION>=<VALUE> switch (or using the GUI):
+
+```
+mkdir build
+cmake -DCOVERAGE=ON ..
+make
+```
+
+
+## 2.2 Running tests
+
+Running tests:
+
+```
+ctest
+```
+or:
+```
+make test
+```
+
+## 2.3 Generating coverage files
+
+Finally 
+
+```
+make coverage
+```
+
+is used to generate coverage files. The files are created within the build directory in *gcov*.
