@@ -5,6 +5,7 @@
 - [[Usage examples|Usage-examples]]
 - [[Usage library|Library-examples]]
 - [[Building with code coverage|Building-with-code-coverage]]
+- [[Available output formats|Output-formats]]
 
 ## Documentation
 
