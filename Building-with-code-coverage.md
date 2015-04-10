@@ -24,7 +24,7 @@ make
 ctest
 make coverage
 ```
-**Note:** If no build type is specified and coverage enabled *DEBUG* will be set.
+**Note:** If no build type is specified and coverage enabled *Debug* will be set.
 
 ## 2.1 Enabling code coverage
 
@@ -35,7 +35,7 @@ The code coverage is enabled through the **`COVERAGE`** option.
 | **ON**     | Enable coverage  |
 | **OFF**    | Disable coverage *(Default*) |
 
-This is usualy enabled using the `-D<OPTION>=<VALUE> switch (or using the GUI):
+This is usualy enabled using the `-D<OPTION>=<VALUE>` switch (or using the GUI):
 
 ```
 mkdir build
