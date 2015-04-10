@@ -24,7 +24,7 @@ make
 ctest
 make coverage
 ```
-
+**Note:** If no build type is specified and coverage enabled *DEBUG* will be set.
 
 ## 2.1 Enabling code coverage
 
