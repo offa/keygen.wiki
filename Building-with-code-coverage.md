@@ -1,10 +1,10 @@
-The project can build with code coverage using *gcov*. This feature is optional and off as default.
+The project can build with code coverage using *lcov*. This feature is optional and off as default.
 
 Code coverage is only supported in *Debug*-mode.
 
 # 1. Requirements
 
-For code coverage **gcov** is required.
+For code coverage **lcov** is required.
 
 
 # 2. General
@@ -13,7 +13,7 @@ In general generating coverage files requires following steps:
 
 1. **Building with coverage enabled**
 1. **Running tests**
-1. **Generate gcov files**
+1. **Use `make coverage` to generate coverage data**
 
 In a nutshell:
 
@@ -64,4 +64,15 @@ Finally
 make coverage
 ```
 
-is used to generate coverage files. The files are created within the build directory in *gcov*.
+is used to generate coverage files. The files are created within the build directory in *coverage/*.
+
+
+## 2.4 Resetting counters
+
+To reset the counters, `make coverage-clean` can be used. 
+
+Example:
+
+```
+make coverage-clean && make unittest && make coverage
+```
